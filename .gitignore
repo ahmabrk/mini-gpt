@@ -1,6 +1,7 @@
 data/
 models/
 checkpoints/
+scripts/
 *.pt
 *.pth
 *.bin
