@@ -1,0 +1,17 @@
+data/
+models/
+checkpoints/
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.gguf
+*.jsonl
+*.parquet
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+.env
+.idea/
+.vscode/
