@@ -16,3 +16,4 @@ __pycache__/
 .env
 .idea/
 .vscode/
+*.ipynb

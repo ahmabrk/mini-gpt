@@ -15,7 +15,7 @@ class CharTokenizer:
         return len(self.chars)
 
     def fit(self, text: str) -> "CharTokenizer":
-        self.chars = sorted(list(set(text)))
+        self.chars = sorted((set(text)))
         self.stoi = {ch: i for i, ch in enumerate(self.chars)}
         self.itos = {i: ch for i, ch in enumerate(self.chars)}
         return self

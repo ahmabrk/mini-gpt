@@ -1,13 +1,14 @@
 [project]
 name = "mini-gpt"
 version = "0.1.0"
-description = "Add your description here"
+description = "mini-gpt"
 readme = "README.md"
 authors = [
     { name = "Ahmed Mabrouk", email = "" }
 ]
 requires-python = ">=3.12"
 dependencies = [
+    "ipykernel>=7.4.0",
     "numpy>=2.5.5",
     "torch>=2.11.0",
 ]

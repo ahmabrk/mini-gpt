@@ -22,7 +22,7 @@ class MemmapDataset:
         self, batch_size: int, block_size: int, device: str | torch.device = "cuda"
     ) -> tuple[torch.Tensor, torch.Tensor]:
         """Retourne un batch (x, y) de shape (batch_size, block_size)."""
-        max_start = len(self.data) - block_size - 1
+        max_start = len(self.data) - block_size
         if max_start <= 0:
             raise ValueError(
                 f"Dataset trop petit ({len(self.data)} tokens) pour block_size={block_size}."
