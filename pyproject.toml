@@ -1,12 +1,22 @@
 [project]
 name = "mini-gpt"
 version = "0.1.0"
-description = "mini-gpt"
+description = "A GPT-style decoder-only Transformer implemented from scratch in PyTorch for character-level language modeling."
 readme = "README.md"
 authors = [
-    { name = "Ahmed Mabrouk", email = "" }
+    { name = "Ahmed Mabrouk" }
 ]
+
+keywords = [
+    "gpt",
+    "transformer",
+    "pytorch",
+    "deep-learning",
+    "language-model",
+]
+
 requires-python = ">=3.12"
+
 dependencies = [
     "ipykernel>=7.4.0",
     "numpy>=2.5.5",
@@ -14,7 +24,7 @@ dependencies = [
 ]
 
 [project.scripts]
-mini-gpt = "mini_gpt:main"
+mini-gpt = "mini_gpt.cli:main"
 
 [build-system]
 requires = ["uv_build>=0.14.0,<0.15.0"]
@@ -26,3 +36,14 @@ torch = { index = "pytorch" }
 [[tool.uv.index]]
 name = "pytorch"
 url = "https://download.pytorch.org/whl/cu128"
+explicit = true
+
+[dependency-groups]
+dev = [
+    "ipykernel>=7.4.0",
+    "pytest>=9.2.0",
+    "ruff>=0.17.8",
+]
+
+[project.urls]
+Repository = "https://github.com/ahmabrk/mini-gpt"

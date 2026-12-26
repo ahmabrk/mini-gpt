@@ -2,6 +2,7 @@ data/
 models/
 checkpoints/
 scripts/
+notebooks/
 *.pt
 *.pth
 *.bin
